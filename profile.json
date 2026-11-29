@@ -26,7 +26,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Vex™",
-    "subtitle": "I built with claude",
+    "subtitle": "Building native desktop apps Made with Claude. 🐧",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": []
