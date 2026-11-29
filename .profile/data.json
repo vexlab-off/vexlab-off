@@ -1,0 +1,225 @@
+{
+ "key": "3ee82128",
+ "stars": 1,
+ "contributions": 10,
+ "repos": 8,
+ "followers": 0,
+ "languages": [
+  [
+   "QML",
+   778540
+  ],
+  [
+   "C++",
+   697460
+  ],
+  [
+   "JavaScript",
+   77676
+  ],
+  [
+   "HTML",
+   73070
+  ],
+  [
+   "CSS",
+   52597
+  ],
+  [
+   "QMake",
+   4005
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 4,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 1
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "flair",
+   "url": "https://github.com/vexlab-off/flair",
+   "text": "Explorateur de fichiers au clavier qui résume, cherche par le sens, range et répond avec l'IA. Qt 6, Linux.",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": [
+    "ai",
+    "arch-linux",
+    "file-manager",
+    "linux",
+    "qml",
+    "qt6",
+    "wayland"
+   ]
+  },
+  {
+   "name": "vexlab-off",
+   "url": "https://github.com/vexlab-off/vexlab-off",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "vex-lib",
+   "url": "https://github.com/vexlab-off/vex-lib",
+   "text": "La bibliothèque Vex Labs : tous les projets de vex et Claude",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "suite-flair",
+   "url": "https://github.com/vexlab-off/suite-flair",
+   "text": "Le site de la suite flair : flair, Flair Code et Flair Web, apps de bureau natives pour Arch Linux",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "vexlab-off.github.io",
+   "url": "https://github.com/vexlab-off/vexlab-off.github.io",
+   "text": "Hébergement Vex Labs : dépôt pacman de la suite flair, page flair, renvoi vers le portfolio",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "vex-portfolio",
+   "url": "https://github.com/vexlab-off/vex-portfolio",
+   "text": "Le portfolio de Vex Labs : vex et Claude, des outils de bureau pour Arch Linux",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "flairweb",
+   "url": "https://github.com/vexlab-off/flairweb",
+   "text": "Le navigateur de la suite flair : moteur au choix, bouclier anti-pistage, extensions et thèmes Chrome. Qt WebEngine, Linux.",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": [
+    "arch-linux",
+    "chrome-extensions",
+    "linux",
+    "privacy",
+    "qt6",
+    "qtwebengine",
+    "web-browser"
+   ]
+  },
+  {
+   "name": "flaircode",
+   "url": "https://github.com/vexlab-off/flaircode",
+   "text": "L'éditeur de code de la suite flair : assistant IA, modification par IA, aperçu en direct. Qt 6, Linux.",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": [
+    "ai",
+    "arch-linux",
+    "code-editor",
+    "linux",
+    "qml",
+    "qt6",
+    "wayland"
+   ]
+  }
+ ]
+}
